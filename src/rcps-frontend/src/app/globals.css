@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+.container-page {
+  @apply p-6 max-w-7xl mx-auto w-full;
+}
+
+.card {
+  @apply bg-white border rounded-lg shadow-sm;
+}
+
+.card-header {
+  @apply px-4 py-3 border-b font-semibold;
+}
+
+.card-body {
+  @apply p-4;
+}
